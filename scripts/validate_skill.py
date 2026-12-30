@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
-"""Validate Build Artful Websites skill package without external dependencies."""
+"""Validate Kailasam Webcraft skill package without external dependencies."""
 from __future__ import annotations
 
+import json
 import re
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SKILL_DIR = ROOT / "skills" / "build-artful-websites"
+SKILL_DIR = ROOT / "skills" / "kailasam-webcraft"
 SKILL_FILE = SKILL_DIR / "SKILL.md"
 REQUIRED = [
     SKILL_FILE,
@@ -34,9 +35,19 @@ def check_frontmatter(text: str) -> list[str]:
     for line in header.splitlines():
         if ":" in line and not line.startswith((" ", "\t")):
             key, value = line.split(":", 1)
-            metadata[key.strip()] = value.strip().strip('"').strip("'")
-    if metadata.get("name") != "build-artful-websites":
-        issues.append("SKILL.md name must be build-artful-websites")
+            key = key.strip()
+            value = value.strip()
+            if key == "description":
+                try:
+                    value = json.loads(value)
+                    if not isinstance(value, str):
+                        raise ValueError("description must be a string")
+                except (ValueError, TypeError):
+                    issues.append("SKILL.md description must be a valid double-quoted YAML string")
+                    continue
+            metadata[key] = value
+    if metadata.get("name") != "kailasam-webcraft":
+        issues.append("SKILL.md name must be kailasam-webcraft")
     if not metadata.get("description") or len(metadata["description"]) < 30:
         issues.append("SKILL.md description missing or too short")
     if len(header) > 1300:

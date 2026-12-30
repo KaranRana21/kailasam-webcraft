@@ -1,9 +1,9 @@
 ---
-name: build-artful-websites
+name: kailasam-webcraft
 description: "Build or redesign premium websites that feel authored rather than AI-generated. This is the house orchestration skill: it combines anti-slop art direction from design-taste-frontend with Emil-style design engineering, motion restraint, performance, accessibility, security, SEO, responsive craft, honest content, and production QA. The reference quality bar is authored design, never a reusable visual template."
 ---
 
-# Build Artful Websites
+# Kailasam Webcraft
 
 ## Mission
 
@@ -28,7 +28,7 @@ Do not merely name them. Use them as separate responsibilities.
 
 ### Authority split
 
-- **Build Artful Websites** owns the complete product outcome and resolves conflicts.
+- **Kailasam Webcraft** owns the complete product outcome and resolves conflicts.
 - **Taste / anti-slop discipline** owns design read, art direction, composition, typography, hierarchy, visual density, brand distinctiveness, and removal of template patterns.
 - **Emil design engineering** owns interaction feel, motion decisions, easing, timing, interruptibility, press/hover/focus behavior, perceived responsiveness, and animation restraint.
 - **Project requirements** override aesthetics whenever usability, accessibility, regulation, trust, or business functionality demands it.

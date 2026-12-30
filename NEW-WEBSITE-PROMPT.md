@@ -1,15 +1,15 @@
 # Universal New Website Launcher
 
-Use this prompt whenever starting a new website with the Build Artful Websites standard.
+Use this prompt whenever starting a new website with the Kailasam Webcraft standard.
 
 ---
 
-Use the **Build Artful Websites** house skill for this entire project.
+Use the **Kailasam Webcraft** house skill for this entire project.
 
 Before you design or code anything:
 
-1. Locate and read installed `build-artful-websites/SKILL.md`.
-2. Locate and read `build-artful-websites/ADVANCED-COMPONENT-INTEGRATION.md`.
+1. Locate and read installed `kailasam-webcraft/SKILL.md`.
+2. Locate and read `kailasam-webcraft/ADVANCED-COMPONENT-INTEGRATION.md`.
 3. If the project also contains these installed skills, read and apply them in this exact order:
    - `design-taste-frontend`
    - `emil-design-eng`
@@ -26,7 +26,7 @@ Before you design or code anything:
    - `gsap-scrolltrigger`
    - `gsap-timeline`
    - `gsap-utils`
-5. Treat `Build Artful Websites` as the orchestrator and final authority for the complete website outcome.
+5. Treat `Kailasam Webcraft` as the orchestrator and final authority for the complete website outcome.
 6. Taste owns art direction/composition. Emil-style rules own interaction/motion judgment. GSAP skills own complex implementation details when GSAP is the right tool. Project usability, accessibility, security, performance, and business requirements override aesthetics.
 
 ## Project brief
@@ -178,7 +178,7 @@ Use strong shared easing tokens:
 
 ## Phase 6 — Advanced component fit check
 
-Before adding any high-craft showpiece component, read and apply `build-artful-websites/ADVANCED-COMPONENT-INTEGRATION.md`.
+Before adding any high-craft showpiece component, read and apply `kailasam-webcraft/ADVANCED-COMPONENT-INTEGRATION.md`.
 
 The **Works Wheel** and **Liquid Glass Carousel** prompts are permanent reference patterns for future builds. Consider them when they improve a portfolio, gallery, project index, spatial navigation, 3D/WebGL surface, or premium motion section. Never force them into every website.
 

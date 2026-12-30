@@ -17,7 +17,7 @@ assignees: KaranRana21
 ## Install command
 
 ```bash
-npx skills add KaranRana21/kailasam-webcraft --skill build-artful-websites
+npx skills add KaranRana21/kailasam-webcraft --skill kailasam-webcraft
 ```
 
 ## Result

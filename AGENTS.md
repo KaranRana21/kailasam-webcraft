@@ -1,13 +1,13 @@
 # Maintainer agent instructions
 
-This repository distributes one agent skill under the Kailasam Webcraft project identity: `skills/build-artful-websites/SKILL.md`.
+This repository distributes one agent skill under the Kailasam Webcraft project identity: `skills/kailasam-webcraft/SKILL.md`.
 
-The public machine identifier remains `build-artful-websites` until a verified package/repository migration is completed.
+The canonical public machine identifier is `kailasam-webcraft`.
 
 ## When working here
 
 - Read core SKILL.md, advanced protocol, README, CONTRIBUTING, and affected examples.
-- Preserve valid YAML frontmatter (`name: build-artful-websites` and nonempty `description`) until package migration is verified.
+- Preserve valid YAML frontmatter (`name: kailasam-webcraft` and a nonempty, double-quoted `description`).
 - Keep guidance stack-agnostic, vendor-neutral, standalone, and truth-based.
 - Never invent users, stars, client deployments, performance scores, external endorsements, or reviews.
 - Avoid destructive Git operations and deployment/network actions without explicit permission.

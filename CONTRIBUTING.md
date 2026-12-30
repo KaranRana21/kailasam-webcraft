@@ -4,7 +4,7 @@ Thanks for improving Kailasam Webcraft. This is an instruction-based, agent-agno
 
 ## Before opening a pull request
 
-1. Read `skills/build-artful-websites/SKILL.md` and related protocol.
+1. Read `skills/kailasam-webcraft/SKILL.md` and related protocol.
 2. Open an issue for major changes to workflow or scope, or explain rationale directly in PR.
 3. Keep changes vendor-neutral and executable by real agents. Do not add fictional benchmarks, references, installations, reviews, awards, or adoption.
 4. Add or revise an example when introducing a new pattern.

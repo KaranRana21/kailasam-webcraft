@@ -4,7 +4,7 @@
 
 ## Prompt
 
-Use `build-artful-websites`. Inspect actual portfolio assets and permitted use. Define editorial composition, typographic hierarchy, and project sequencing before picking effects. Write `DESIGN.md`. Build strong static project indexes with accessible category filters and accurate credits. Consider spatial gallery or subtle GSAP choreography only if it makes navigation and storytelling better; use advanced integration protocol for performance cleanup and touch/reduced-motion fallbacks. Avoid fake awards, client logos, and self-congratulatory testimonials.
+Use `kailasam-webcraft`. Inspect actual portfolio assets and permitted use. Define editorial composition, typographic hierarchy, and project sequencing before picking effects. Write `DESIGN.md`. Build strong static project indexes with accessible category filters and accurate credits. Consider spatial gallery or subtle GSAP choreography only if it makes navigation and storytelling better; use advanced integration protocol for performance cleanup and touch/reduced-motion fallbacks. Avoid fake awards, client logos, and self-congratulatory testimonials.
 
 ## Acceptance criteria
 

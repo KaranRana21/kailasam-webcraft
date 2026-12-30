@@ -4,7 +4,7 @@
 
 ## Prompt
 
-Use `build-artful-websites`. Inspect real product UI, pricing, feature availability, existing design system, and target audience. Write `DESIGN.md` with trust-first art direction. Explain use cases using actual screenshots and concrete outcomes; avoid generic SaaS three-card formula and unsupported metrics. Implement clear demo CTA and understandable forms. Motion should support product explanation, not block reading. Ensure accessible form errors and confirmation, valid metadata, performance, and privacy-respecting data handling.
+Use `kailasam-webcraft`. Inspect real product UI, pricing, feature availability, existing design system, and target audience. Write `DESIGN.md` with trust-first art direction. Explain use cases using actual screenshots and concrete outcomes; avoid generic SaaS three-card formula and unsupported metrics. Implement clear demo CTA and understandable forms. Motion should support product explanation, not block reading. Ensure accessible form errors and confirmation, valid metadata, performance, and privacy-respecting data handling.
 
 ## Acceptance criteria
 

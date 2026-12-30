@@ -1,6 +1,6 @@
 # Advanced Component Integration Protocol
 
-This protocol is part of Build Artful Websites and applies to every new website.
+This protocol is part of Kailasam Webcraft and applies to every new website.
 
 Its job is not to force the same showpiece component into every project. Its job is to ensure that when a premium interaction, gallery, portfolio index, carousel, spatial navigation pattern, 3D/WebGL surface, or motion-heavy section is appropriate, it is integrated with the same rigor as the rest of the site instead of being dropped in as a demo.
 
@@ -70,7 +70,7 @@ When the installed GreenSock skill pack is available, use the relevant skill(s) 
 - `gsap-timeline`
 - `gsap-utils`
 
-Build Artful Websites remains the orchestrator. Emil-style motion judgment decides **whether** an effect should exist and how it should feel. GSAP skills decide **how to implement** complex choreography correctly when GSAP is the right tool.
+Kailasam Webcraft remains the orchestrator. Emil-style motion judgment decides **whether** an effect should exist and how it should feel. GSAP skills decide **how to implement** complex choreography correctly when GSAP is the right tool.
 
 Use GSAP when it materially improves timeline coordination, ScrollTrigger scenes, sequencing, complex transforms, FLIP-like choreography, plugin-driven effects, or imperative high-performance animation. Do not use GSAP for a simple hover, opacity fade, or press state that CSS handles better.
 
@@ -111,7 +111,7 @@ For every advanced component:
 3. **Install** — add only missing dependencies.
 4. **Integrate** — place in the page narrative with real project data/assets.
 5. **Art-direct** — restyle from demo appearance into the project's own visual language.
-6. **Motion-review** — apply Build Artful Websites + Emil judgment; delete unjustified motion.
+6. **Motion-review** — apply Kailasam Webcraft + Emil judgment; delete unjustified motion.
 7. **GSAP-review** — if GSAP is used, apply the installed GSAP skill(s) for framework setup, timelines/plugins/ScrollTrigger, and performance.
 8. **Accessibility** — keyboard, focus, reduced motion, semantic labeling, fallbacks.
 9. **Performance** — measure bundle, rendering cost, scroll smoothness, memory, mobile behavior, and lifecycle cleanup.

@@ -1,6 +1,6 @@
 # Security policy
 
-Build Artful Websites is a text-based instruction skill. It executes no code during installation beyond third-party installer behavior. Agents using these instructions may write, run, or deploy code; review agent proposals and respect project permissions.
+Kailasam Webcraft is a text-based instruction skill. It executes no code during installation beyond third-party installer behavior. Agents using these instructions may write, run, or deploy code; review agent proposals and respect project permissions.
 
 ## Reporting
 

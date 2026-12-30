@@ -11,10 +11,12 @@ This is an [Agent Skill](https://agentskills.io/), not a site theme, component l
 Requires Node.js/npm for installer. Use agent supported by [Skills CLI](https://skills.sh/).
 
 ```bash
-npx skills add KaranRana21/kailasam-webcraft --skill build-artful-websites
+npx skills add KaranRana21/kailasam-webcraft --skill kailasam-webcraft
 ```
 
-Repository identity is **Kailasam Webcraft**. Current skill identifier remains `build-artful-websites` for compatibility while migration is verified. This preserves existing installs instead of breaking users.
+Repository and skill identifier are both **Kailasam Webcraft** (`kailasam-webcraft`).
+
+**Migrating an existing installation:** install the new identifier using the command above. Check installed skills with `npx skills list`; remove your previous identifier with `npx skills remove <previous-skill-name>` only after backing up any local customizations. Update project prompts to use `kailasam-webcraft`.
 
 No OpenAI key required to **install** this instruction-only skill.
 
@@ -24,7 +26,7 @@ No OpenAI key required to **install** this instruction-only skill.
 
 Start any new website or redesign with:
 
-> Use the `build-artful-websites` skill. Inspect existing repository, real brand assets, audience, and business goals. Define a creative thesis and write `DESIGN.md`. Make static composition exceptional before adding motion. Reject generic landing-page patterns. Implement useful interaction states, accessibility, honest content, responsive art direction, and production QA.
+> Use the `kailasam-webcraft` skill. Inspect existing repository, real brand assets, audience, and business goals. Define a creative thesis and write `DESIGN.md`. Make static composition exceptional before adding motion. Reject generic landing-page patterns. Implement useful interaction states, accessibility, honest content, responsive art direction, and production QA.
 
 Want complete fill-in brief? Copy [NEW-WEBSITE-PROMPT.md](NEW-WEBSITE-PROMPT.md).
 
@@ -50,12 +52,12 @@ Want complete fill-in brief? Copy [NEW-WEBSITE-PROMPT.md](NEW-WEBSITE-PROMPT.md)
 8. **Production check:** accessibility, reduced motion, Core Web Vitals, security, SEO, real conversion journeys.
 9. **Verify:** tests, live behavior if deployed, cleanup, and content honesty.
 
-Read full rules in [SKILL.md](skills/build-artful-websites/SKILL.md).
+Read full rules in [SKILL.md](skills/kailasam-webcraft/SKILL.md).
 
 ## Included
 
 ```text
-skills/build-artful-websites/
+skills/kailasam-webcraft/
   SKILL.md
   ADVANCED-COMPONENT-INTEGRATION.md
 NEW-WEBSITE-PROMPT.md
@@ -63,7 +65,7 @@ LICENSE
 README.md
 ```
 
-[Advanced Component Integration](skills/build-artful-websites/ADVANCED-COMPONENT-INTEGRATION.md) covers spatial galleries, GSAP timelines, Three.js/WebGL effects, and complex UI components, including keyboard, touch, reduced-motion, performance, and failure fallbacks.
+[Advanced Component Integration](skills/kailasam-webcraft/ADVANCED-COMPONENT-INTEGRATION.md) covers spatial galleries, GSAP timelines, Three.js/WebGL effects, and complex UI components, including keyboard, touch, reduced-motion, performance, and failure fallbacks.
 
 ## Example briefs
 
