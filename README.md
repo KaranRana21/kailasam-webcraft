@@ -1,8 +1,8 @@
-# Build Artful Websites
+# Kailasam Webcraft
 
 **Open-source design-engineering skill for websites that feel authored, not AI-templated.**
 
-Most AI website prompts ask for polish. Build Artful Websites specifies **how to make design decisions and verify them**: brand-specific creative direction, strong static composition, purposeful interaction/motion, mobile art direction, accessibility, performance, security, SEO, and production QA.
+Kailasam Webcraft is Karan Rana's open-source design-engineering system for building premium, production-ready websites with deliberate art direction, interaction craft, responsive composition, accessibility, performance, security, SEO, and functional QA.
 
 This is an [Agent Skill](https://agentskills.io/), not a site theme, component library, or guarantee of a particular design award. Works standalone; optional specialized design and GSAP skills can extend it.
 
@@ -11,16 +11,12 @@ This is an [Agent Skill](https://agentskills.io/), not a site theme, component l
 Requires Node.js/npm for the installer. Use an agent supported by the [Skills CLI](https://skills.sh/).
 
 ```bash
-npx skills add KaranRana21/build-artful-websites
-```
-
-To select this skill explicitly:
-
-```bash
 npx skills add KaranRana21/build-artful-websites --skill build-artful-websites
 ```
 
-Follow CLI prompts to choose project/global scope and agent. No OpenAI key required to **install** this instruction-only skill.
+The repository is currently published under its original machine/package identifier, `build-artful-websites`, while **Kailasam Webcraft** is its project identity. No installation command is being changed until repository/package migration is verified.
+
+No OpenAI key required to **install** this instruction-only skill.
 
 **Compatibility note:** Installation is via external Skills CLI; instructions are agent-agnostic. Exact installation behavior depends on CLI version and available agent adapters. Other named companion skills are **not** bundled.
 
@@ -34,7 +30,7 @@ Want a complete fill-in brief? Copy [NEW-WEBSITE-PROMPT.md](NEW-WEBSITE-PROMPT.m
 
 ## What changes in practice?
 
-| Generic AI website | Artful website |
+| Generic AI website | Kailasam Webcraft |
 | --- | --- |
 | Identical centered hero + gradient + feature cards | Layout emerges from brand, content, and audience |
 | Animation on every scroll event | Motion earns its place through frequency and purpose |
@@ -89,21 +85,36 @@ python3 scripts/validate_skill.py
 
 Checks required files, agent-skill frontmatter, and local Markdown links. [GitHub Actions](.github/workflows/validate-skill.yml) runs validator on pushes and pull requests. Structural validation cannot prove visual quality; test generated websites separately.
 
+## Codex-assisted maintenance
+
+Kailasam Webcraft is designed to use Codex as maintainer infrastructure, not as marketing decoration.
+
+Planned and documented workflows include:
+
+- PR review against skill rules
+- issue triage and reproduction summaries
+- documentation consistency checks
+- release-note preparation
+- cross-agent compatibility checks
+- security review when available
+
+See [Codex Maintenance](docs/CODEX-MAINTENANCE.md).
+
+The repository also includes a manually triggered, read-only Codex GitHub Action workflow. It requires repository configuration before use and never treats generated output as automatic maintainer approval.
+
 ## Roadmap and release process
 
 - [Public installer/agent compatibility test](https://github.com/KaranRana21/build-artful-websites/issues/1)
 - [Evidence-backed before/after website example](https://github.com/KaranRana21/build-artful-websites/issues/2)
 - [Release checklist](docs/RELEASE-PROCESS.md)
-- [Planned Codex maintainer workflows](docs/CODEX-MAINTENANCE.md)
+- [Codex maintainer workflows](docs/CODEX-MAINTENANCE.md)
 - [Honest adoption measurement](docs/ADOPTION.md)
 
-No independent installation or widespread adoption is claimed while those checks are open. Repository is usable as a public instruction package; first tagged release will follow verified installation.
+No independent installation or widespread adoption is claimed without evidence. No OpenAI affiliation is claimed.
 
 ## Maintain and contribute
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for changes, validation, and PR expectations. Report vulnerabilities via [SECURITY.md](SECURITY.md). Review releases/changelog for evolution.
-
-Current project is early-stage. We do **not** claim usage numbers, stars, endorsements, award wins, client deployments, or official OpenAI affiliation.
 
 **Quality gate:** *Would a strong designer call this authored, and a strong engineer trust it in production?*
 
