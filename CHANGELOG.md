@@ -4,8 +4,10 @@ Changes are factual summaries of repository publications. No user-adoption or ef
 
 ## Unreleased
 
-- Added open-source project documentation, contributor guidance, practical examples, and validation workflow.
-- Clarified adoption reporting and the split between public skill and optional companion skills.
+- Reframed project identity as **Kailasam Webcraft** while preserving current machine/package identifier `build-artful-websites` pending verified migration.
+- Added explicit Codex-assisted maintainer workflow documentation.
+- Added manually triggered, read-only Codex GitHub Action workflow.
+- Tightened maintainer and CI security guidance.
 
 ## 1.0.0 — Initial public skill
 
