@@ -1,6 +1,6 @@
 ---
 name: build-artful-websites
-description: Build or redesign premium websites that feel authored rather than AI-generated. This is the house orchestration skill: it combines anti-slop art direction from design-taste-frontend with Emil-style design engineering, motion restraint, performance, accessibility, security, SEO, responsive craft, honest content, and production QA. The reference quality bar is authored design, never a reusable visual template.
+description: "Build or redesign premium websites that feel authored rather than AI-generated. This is the house orchestration skill: it combines anti-slop art direction from design-taste-frontend with Emil-style design engineering, motion restraint, performance, accessibility, security, SEO, responsive craft, honest content, and production QA. The reference quality bar is authored design, never a reusable visual template."
 ---
 
 # Build Artful Websites
