@@ -1,31 +1,76 @@
-# Proposed Codex-assisted OSS maintenance workflows
+# Codex-assisted OSS maintenance
 
-These are planned uses, **not claims of existing automation or funded credits**.
+Kailasam Webcraft is intentionally designed so Codex can reduce maintainer workload while keeping human ownership of decisions.
 
-## 1. Review incoming PRs
+OpenAI's current Codex-for-OSS program looks for active open-source maintenance, including PR review, issue triage, release management, and ongoing responsibility. This repository therefore keeps Codex workflows concrete and reviewable rather than claiming hypothetical adoption.
 
-Codex drafts a design/engineering checklist against core SKILL.md, flags inconsistent instruction changes, questionable claims, inaccessible examples, and missing mobile/performance/security guidance. Human maintainer reviews every comment and final decision.
+## Current repository workflow
 
-## 2. Issue triage
+`AGENTS.md` defines maintainer rules and boundaries.
 
-For reproducible installer or agent-interoperability reports, Codex summarizes environment and reproduction, proposes minimal documentation fixes, and suggests tests. Do not disclose private logs.
+`.github/workflows/codex-maintenance.yml` provides a manually triggered, read-only Codex workflow for maintainer analysis. It is deliberately not enabled on arbitrary public pull requests.
 
-## 3. Quality validation
+## Intended uses
 
-Run `python3 scripts/validate_skill.py` on changes. Codex can help add static checks as coverage expands. Treat passing checks as structural validity, **not** proof generated sites are excellent.
+### PR review
 
-## 4. Release stewardship
+Codex reviews proposed changes against:
 
-Codex can draft concise changelog and migration notes from merged commits, verify referenced paths and license metadata, and prepare release candidates. Human maintainer signs off and publishes.
+- skill consistency
+- correctness
+- accessibility
+- responsive behavior
+- performance
+- security
+- content honesty
+- documentation consistency
 
-## 5. Cross-agent compatibility
+Human maintainer decides whether feedback is accepted.
 
-Use anonymized examples to compare instruction interpretation across coding agents and spot where guidance must become clearer.
+### Issue triage
 
-## Funding rationale
+Codex can summarize reproducible installer, compatibility, or instruction-quality reports and propose minimal documentation/test changes.
 
-API credits could automate PR review summaries, context-aware maintenance triage, doc/skill consistency audits, and release preparation as genuine community activity grows. Protect user data and keep reviews human-controlled.
+Private logs and credentials must never enter prompts.
 
-## Evidence to collect
+### Release stewardship
 
-Merged public PRs, real issues and resolution times, release notes, meaningful adoption, and maintenance effort reductions if measured. Never substitute projected benefits for observed results.
+Codex can draft:
+
+- changelog entries
+- migration notes
+- release checklists
+- verification summaries
+
+Human maintainer signs off before publication.
+
+### Security
+
+When Codex Security access is available, security review should be treated as separate from normal design review. Findings require human validation before remediation or disclosure.
+
+## Why API credits would matter
+
+API credits would let this project run repeatable maintainer workflows as public usage grows:
+
+- review every eligible PR
+- triage issue reports
+- audit skill/docs consistency
+- prepare releases
+- validate security-sensitive changes
+- reduce repetitive maintainer work
+
+This is a maintainer-automation use case, not a claim that credits are currently available.
+
+## Evidence policy
+
+Only report observed:
+
+- public PRs
+- public issues
+- releases
+- independent installations
+- public project references
+- measured maintenance time
+- measured workflow outcomes
+
+Never convert planned workflows into adoption claims.
