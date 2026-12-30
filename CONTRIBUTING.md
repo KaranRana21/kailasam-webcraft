@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for improving Build Artful Websites. This is an instruction-based, agent-agnostic skill. Changes should make real design and engineering decisions clearer—not add fashionable effects.
+Thanks for improving Kailasam Webcraft. This is an instruction-based, agent-agnostic skill. Changes should make real design and engineering decisions clearer—not add fashionable effects.
 
 ## Before opening a pull request
 
@@ -10,6 +10,7 @@ Thanks for improving Build Artful Websites. This is an instruction-based, agent-
 4. Add or revise an example when introducing a new pattern.
 5. Run the local validator: `python3 scripts/validate_skill.py`.
 6. Explain *why* change improves design quality, reliability, or accessibility and what tradeoffs it introduces.
+7. For changes touching CI, review least-privilege permissions and untrusted-input handling.
 
 ## Pull request checklist
 
@@ -20,16 +21,17 @@ Thanks for improving Build Artful Websites. This is an instruction-based, agent-
 - [ ] Skill frontmatter and local references validate
 - [ ] Example/prompt refreshed where behavior changes
 - [ ] No private client materials, secrets, credentials, or unpublished project code
+- [ ] CI permissions and external-input boundaries reviewed
 
 Small editorial corrections welcome. For changes to shared reference patterns, cite concrete scenarios and include fallback/cleanup guidance.
 
 ## Issue guidance
 
-Report unclear instructions, broken links, failed installation, agent-specific interpretation issues, and missing accessibility/performance rules. Supply minimal reproducer and the agent/version used when possible.
+Report unclear instructions, broken links, failed installation, agent-specific interpretation issues, and missing accessibility/performance rules. Supply minimal reproducer and agent/version used when possible.
 
 ## Development
 
-No package manager required to change the skill. Skill metadata follows the Agent Skills `SKILL.md` convention, with `name` and `description` YAML frontmatter. Validator uses Python standard library only.
+No package manager required to change skill. Skill metadata follows Agent Skills `SKILL.md` convention, with `name` and `description` YAML frontmatter. Validator uses Python standard library only.
 
 ## Code of conduct
 
