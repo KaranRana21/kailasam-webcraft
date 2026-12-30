@@ -8,13 +8,13 @@ This is an [Agent Skill](https://agentskills.io/), not a site theme, component l
 
 ## Install
 
-Requires Node.js/npm for the installer. Use an agent supported by the [Skills CLI](https://skills.sh/).
+Requires Node.js/npm for installer. Use agent supported by [Skills CLI](https://skills.sh/).
 
 ```bash
-npx skills add KaranRana21/build-artful-websites --skill build-artful-websites
+npx skills add KaranRana21/kailasam-webcraft --skill build-artful-websites
 ```
 
-The repository is currently published under its original machine/package identifier, `build-artful-websites`, while **Kailasam Webcraft** is its project identity. No installation command is being changed until repository/package migration is verified.
+Repository identity is **Kailasam Webcraft**. Current skill identifier remains `build-artful-websites` for compatibility while migration is verified. This preserves existing installs instead of breaking users.
 
 No OpenAI key required to **install** this instruction-only skill.
 
@@ -24,9 +24,9 @@ No OpenAI key required to **install** this instruction-only skill.
 
 Start any new website or redesign with:
 
-> Use the `build-artful-websites` skill. Inspect existing repository, real brand assets, audience, and business goals. Define a creative thesis and write `DESIGN.md`. Make the static composition exceptional before adding motion. Reject generic landing-page patterns. Implement useful interaction states, accessibility, honest content, responsive art direction, and production QA.
+> Use the `build-artful-websites` skill. Inspect existing repository, real brand assets, audience, and business goals. Define a creative thesis and write `DESIGN.md`. Make static composition exceptional before adding motion. Reject generic landing-page patterns. Implement useful interaction states, accessibility, honest content, responsive art direction, and production QA.
 
-Want a complete fill-in brief? Copy [NEW-WEBSITE-PROMPT.md](NEW-WEBSITE-PROMPT.md).
+Want complete fill-in brief? Copy [NEW-WEBSITE-PROMPT.md](NEW-WEBSITE-PROMPT.md).
 
 ## What changes in practice?
 
@@ -63,11 +63,11 @@ LICENSE
 README.md
 ```
 
-[Advanced Component Integration](skills/build-artful-websites/ADVANCED-COMPONENT-INTEGRATION.md) covers when to adapt spatial galleries, GSAP timelines, Three.js/WebGL effects, and complex UI components—and how to provide keyboard, touch, reduced-motion, performance, and failure fallbacks.
+[Advanced Component Integration](skills/build-artful-websites/ADVANCED-COMPONENT-INTEGRATION.md) covers spatial galleries, GSAP timelines, Three.js/WebGL effects, and complex UI components, including keyboard, touch, reduced-motion, performance, and failure fallbacks.
 
 ## Example briefs
 
-- **[Local business](examples/local-business.md):** build with real menu, reservation links, contact info, and review integrity.
+- **[Local business](examples/local-business.md):** real menu, reservation links, contact info, review integrity.
 - **[Creative portfolio](examples/creative-portfolio.md):** distinctive spatial navigation, credible case studies, restrained motion.
 - **[Product site](examples/product-site.md):** conversion-led clarity, accessible interactions, fast product journeys.
 
@@ -87,9 +87,9 @@ Checks required files, agent-skill frontmatter, and local Markdown links. [GitHu
 
 ## Codex-assisted maintenance
 
-Kailasam Webcraft is designed to use Codex as maintainer infrastructure, not as marketing decoration.
+Kailasam Webcraft treats Codex as maintainer infrastructure, not marketing decoration.
 
-Planned and documented workflows include:
+Documented maintainer workflows cover:
 
 - PR review against skill rules
 - issue triage and reproduction summaries
@@ -100,22 +100,29 @@ Planned and documented workflows include:
 
 See [Codex Maintenance](docs/CODEX-MAINTENANCE.md).
 
-The repository also includes a manually triggered, read-only Codex GitHub Action workflow. It requires repository configuration before use and never treats generated output as automatic maintainer approval.
+Repository includes manually triggered, read-only Codex GitHub Action workflow. It requires repository configuration before use and never treats generated output as automatic maintainer approval.
+
+## Maintainer operating model
+
+See [Maintainer Playbook](docs/MAINTAINER-PLAYBOOK.md).
+
+Core rule: deterministic checks stay in scripts/CI; context-heavy review stays with Codex; human maintainer owns final decisions.
 
 ## Roadmap and release process
 
-- [Public installer/agent compatibility test](https://github.com/KaranRana21/build-artful-websites/issues/1)
-- [Evidence-backed before/after website example](https://github.com/KaranRana21/build-artful-websites/issues/2)
+- [Public installer/agent compatibility test](https://github.com/KaranRana21/kailasam-webcraft/issues/1)
+- [Evidence-backed before/after website example](https://github.com/KaranRana21/kailasam-webcraft/issues/2)
 - [Release checklist](docs/RELEASE-PROCESS.md)
 - [Codex maintainer workflows](docs/CODEX-MAINTENANCE.md)
 - [Honest adoption measurement](docs/ADOPTION.md)
+- [Maintainer playbook](docs/MAINTAINER-PLAYBOOK.md)
 
-No independent installation or widespread adoption is claimed without evidence. No OpenAI affiliation is claimed.
+No independent installation, widespread adoption, performance benchmark, endorsement, or OpenAI affiliation is claimed without evidence.
 
 ## Maintain and contribute
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for changes, validation, and PR expectations. Report vulnerabilities via [SECURITY.md](SECURITY.md). Review releases/changelog for evolution.
 
-**Quality gate:** *Would a strong designer call this authored, and a strong engineer trust it in production?*
+**Quality gate:** *Would a strong designer call this authored, and would a strong engineer trust it in production?*
 
 Maintainer: [KaranRana21](https://github.com/KaranRana21) · License: [MIT](LICENSE)
